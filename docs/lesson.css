@@ -1,13 +1,13 @@
 @font-face {
   font-family: "Worksheet Sans KR";
-  src: url("fonts/worksheet-sans.woff2") format("woff2");
+  src: url("fonts/worksheet-sans.woff2?v=2") format("woff2");
   font-weight: 100 900;
   font-display: swap;
 }
 
 @font-face {
   font-family: "Worksheet Rounded";
-  src: url("fonts/worksheet-round.woff2") format("woff2");
+  src: url("fonts/worksheet-round.woff2?v=2") format("woff2");
   font-weight: 400;
   font-display: swap;
 }
