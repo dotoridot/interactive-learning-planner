@@ -19,7 +19,7 @@ const lessonCopy = {
     "axis": "Vertical axis",
     "ticks": "Tick labels",
     "chartText": "Read chart as text",
-    "end": "{name} ends at tick {position} above zero.",
+    "end": "The bar for {name} ends at tick {position} above zero.",
     "charts": [
       [
         "Books scale"
