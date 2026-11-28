@@ -1,32 +1,64 @@
-# 인터랙티브 학습 설계
+# Interactive Learning Planner
 
-`interactive-learning-planner`는 주제, 학습자, 수업 시간을 바탕으로 실습형 HTML 학습 화면을 설계하는 Agent Skill입니다. 각 화면에서 학습자가 무엇을 하고, 어떤 피드백을 받고, 마지막에 무엇을 스스로 할 수 있어야 하는지 정합니다. 기본 결과물은 교사나 제작자가 검토할 수 있는 설계서입니다. 구현이 필요하면 요청에 HTML 제작도 포함하세요.
+[한국어](README.ko.md)
 
-## 설치
+Give Codex a lesson topic, who will learn it, and how much time they have. Interactive Learning Planner drafts an interactive HTML lesson one screen at a time, with the questions students will answer and the feedback they'll see when they get stuck.
 
-Node.js 22.20 이상에서 스킬을 사용할 프로젝트 폴더로 이동한 뒤 실행하세요. 아래 명령은 현재 프로젝트의 Codex용 스킬을 설치합니다.
+Teachers can use the plan to review the work students will do. Learning designers can hand it to a developer with the scoring rules and screen behaviour already spelled out. The plan is written in the language you request. If you give the learner's language, the learner-facing copy follows that choice.
+
+## What a plan looks like
+
+"Make an interactive lesson about bar charts" gives Codex a topic. Add the mistake you've seen in class and what you want students to be able to do by the end.
+
+> Plan a 20-minute lesson for fifth graders who can read a bar on an axis marked in ones but misread axes marked in twos. It needs to work on phones and with a keyboard. By the end, students should read two values from a new chart and use them to find the difference.
+
+Here is an excerpt of a blueprint you can hand to a builder.
+
+| Screen | What the learner does | What the screen does next |
+| --- | --- | --- |
+| Guided practice · 5 min | Read bars at 8 and 4 and enter the difference. | If the learner enters 2, say "There are two tick intervals between the bars. How many books does each interval represent?" Keep the answer in the field for a retry. |
+| Independent practice · 6 min | Read bars at 10 and 4, enter both counts and the difference, then choose the calculation method. | Score the first complete attempt. Accept 10, 4, 6, and "Subtract the smaller count from the larger count." Show explanations after submission. |
+| Review · 3 min | Recall what one tick interval means before revealing the rule. | Offer the guided question again if the learner counted intervals instead of reading the scale. |
+
+An acceptance check gives the builder something to test. Submit the independent question with an empty field. Focus should move to that field, the answer should stay hidden, and the next complete submission should still count as the first attempt.
+
+The [full English example](interactive-learning-planner/references/bar-chart-blueprint.en.md) shows how the opening screens fit into the 20 minutes and how a learner can read the chart with assistive technology. You can also read the [Korean example](interactive-learning-planner/references/bar-chart-blueprint.md).
+
+## Quick start
+
+You need Node.js 22.20 or later, Git, and Codex. Open a terminal in the project where you want to use the skill.
 
 ```bash
-npx skills add https://github.com/dotoridot/interactive-learning-planner --skill interactive-learning-planner -a codex -y
-```
-
-설치하기 전에 저장소가 제공하는 스킬을 확인할 수 있습니다.
-
-```bash
+node --version
 npx skills add https://github.com/dotoridot/interactive-learning-planner --list
+npx skills add https://github.com/dotoridot/interactive-learning-planner --skill interactive-learning-planner -a codex -y
+npx skills list
 ```
 
-## 사용
+The first skills command lists what the public repository provides. The second installs this skill for Codex in the current project. The last confirms it is installed locally.
 
-Codex에서 `$interactive-learning-planner`를 입력해 스킬을 선택하고 학습 주제와 조건을 적으세요. 대상과 선수 지식, 시간, 사용 기기, 학습자가 마지막에 할 수 있어야 하는 일을 알려주면 화면과 활동을 구체적으로 설계할 수 있습니다.
+Open Codex in the same project. Type `$interactive-learning-planner` to select the skill, then paste the bar chart prompt above or describe your own lesson. For a first run, include the time available, what learners already know, any device or accessibility needs, and one thing learners should be able to do on their own. Attach any required teaching material or tell Codex where to find it.
 
-> $interactive-learning-planner
->
-> 초등학교 5학년이 20분 동안 막대그래프를 읽는 연습을 할 수 있는 HTML 학습 화면을 기획해 줘. 한 집단의 수는 읽을 수 있지만 눈금이 2씩 증가하면 자주 틀려. 스마트폰으로도 학습할 수 있어야 해.
+## What to expect
 
-설계서는 예를 들어 20분을 눈금 확인 2분, 풀이 시범 4분, 힌트가 있는 연습 5분, 독립 적용 6분, 복습 3분으로 나눕니다. 독립 적용에서는 세로축이 2씩 증가하는 새 그래프를 읽고, 두 항목의 값과 차이를 입력하고 계산 방법을 고르게 합니다. 눈금과 항목 개수를 혼동한 학습자에게는 축의 단위를 먼저 확인하는 방법을 안내합니다. 검수 기준에는 제출 전 정답을 숨기고, 화면을 돌아와도 입력을 유지하며, 색을 구분하지 않아도 피드백을 읽을 수 있는지 포함합니다.
+The plan connects learning goals to activities and evidence. It gives each screen a time allowance, prompts or materials, and rules for feedback and navigation. It also specifies what learners do after the worked example, how they review the lesson, and which cases to check during implementation.
 
-## 구성
+The default visual style is a grayscale study notebook with borderless buttons and no left-edge accent stripes. It pairs small amounts of red, green, and yellow with text labels for feedback, keeps keyboard focus visible, and puts navigation within reach on small screens. Describe your style if the lesson needs to fit an existing design.
 
-- [SKILL.md](interactive-learning-planner/SKILL.md)는 학습 목표, 활동, 화면 흐름, 피드백, 검수 기준을 설계하는 지침입니다.
-- [막대그래프 설계 예시](interactive-learning-planner/references/bar-chart-blueprint.md)는 학습 요청을 문항, 정답, 분기 피드백, 검수 절차가 포함된 화면 설계로 구체화합니다.
+The default deliverable is a plan. Ask for HTML explicitly if you want Codex to build it as well. Review the lesson content and try the interactions with your learners before relying on it in class.
+
+## If you get stuck
+
+| What you see | What to try |
+| --- | --- |
+| `npx` fails before it lists a skill. | Check `node --version` and `git --version`. Use Node.js 22.20 or later and make sure Git is on your path. |
+| Codex cannot find the skill. | Run `npx skills list` in the project where you installed it. Check that the skill appears and open a new Codex session from that directory. Then type `$interactive-learning-planner` again. |
+| The plan could fit almost any class. | Give Codex a real learner mistake and one task students should complete independently. Ask for the exact question, expected answer, feedback for that mistake, and one way to check the interaction. |
+
+See the [skills CLI troubleshooting guide](https://github.com/vercel-labs/skills/blob/main/docs/troubleshooting.md) for installation errors.
+
+## Repository guide
+
+- [Skill instructions](interactive-learning-planner/SKILL.md)
+- [Worked example in English](interactive-learning-planner/references/bar-chart-blueprint.en.md)
+- [Worked example in Korean](interactive-learning-planner/references/bar-chart-blueprint.md)

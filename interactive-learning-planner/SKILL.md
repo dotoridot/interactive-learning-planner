@@ -1,34 +1,34 @@
 ---
 name: interactive-learning-planner
-description: Plan interactive HTML lessons, tutorials, and practice for any subject. Use when asked to turn a learning topic or materials into a screen-by-screen experience with activities, feedback, practice, review, and acceptance criteria. 인터랙티브 HTML 학습 화면, 실습형 수업, 학습 활동을 기획할 때 사용한다.
+description: Plan interactive HTML lessons, tutorials, and practice for any subject. Use when a learner or teacher needs a screen-by-screen plan with activities, feedback, independent practice, and acceptance criteria. 인터랙티브 HTML 학습 화면, 실습형 수업, 학습 활동을 기획할 때 사용한다.
 ---
 
-# 인터랙티브 학습 설계
+# Interactive Learning Planner
 
-기본 결과물은 제작 가능한 설계서다. 사용자가 구현까지 요청하면 설계에서 합의된 화면과 동작을 구현한다. 기획 요청에는 설계서만 제공한다. 결과물은 사용자가 쓰는 언어로 작성한다.
+Write a plan a teacher can review and a builder can implement. Implement the lesson only when the user asks for that as well. Write the plan in the requested language, or the user's language when unspecified. Use the learners' stated language for instructions, questions, and feedback they will read.
 
-## 학습 조건과 성취 증거
+## Set the learning target
 
-- 주제, 대상, 선수 지식, 수업 시간, 사용 기기, 접근성 요구, 필수 자료를 확인한다. 빠진 조건은 결과를 크게 바꾸는 경우에만 질문한다. 진행 가능한 경우에는 가정을 짧게 밝히고 설계한다.
-- 각 목표를 학습자의 행동과 성공 기준으로 쓴다. 예를 들어 “단위가 2인 새 그래프에서 두 값의 차이를 구하고, 읽은 두 값으로 답의 근거를 쓴다.” 각 목표에 활동과 성취 증거를 연결한다.
-- 전체 시간 안에 안내, 입력, 피드백, 재시도, 복습을 배치한다. 시간이 부족하면 부차적인 목표나 활동의 수를 줄인다.
+- Establish the topic, learners, prior knowledge, available time, devices, accessibility needs, and required materials. Ask only about missing information that would materially change the design. Otherwise state your assumptions and proceed.
+- Give each goal an observable action and a success criterion. For example, ask learners to find the difference between two values on a new chart with a scale in twos and show the two values they used. Tie each goal to an activity and the evidence it produces.
+- Budget for instructions, responses, feedback, retries, and review. When time is tight, trim the number of goals or activities.
 
-## 활동과 화면 흐름
+## Plan activities and screens
 
-1. 학습 행동에 맞는 상호작용을 고른다. 비교에는 선택과 근거 설명, 절차에는 순서 배열이나 단계 입력, 개념 적용에는 새 사례 판별이나 짧은 답안을 활용한다. 배열이나 조작이 필요하면 키보드와 터치에서도 같은 선택을 할 수 있게 설계한다.
-2. 풀이 예시에서 판단 과정과 판단 근거를 보여 준다. 이어서 단서가 있는 연습을 제공하고, 독립 적용에서는 단서를 거둔 뒤 새 사례로 같은 목표를 확인한다. 학습 범위가 좁으면 한 화면에서 여러 단계를 다룰 수 있다.
-3. 화면마다 학습자가 볼 자료, 할 행동, 제출하거나 이동하는 방법, 응답에 따른 피드백을 정한다. 핵심 문항에는 실제 문항, 대표 응답, 정답이나 채점 기준을 넣는다. 개방형 문항은 필수 근거, 허용 답변, 다시 검토할 사례를 정한다.
-4. 풀이 상황에 필요한 성공, 부분 성공, 흔한 오답, 미입력 상태의 처리를 명시한다. 오류 원인과 다음 행동을 알려 주고, 힌트나 예시를 언제 공개할지 정한다. 이전 화면으로 돌아가거나 다시 시도할 때 유지할 입력과 초기화할 상태를 구분한다.
-5. 마무리에서는 학습자가 핵심 규칙을 직접 떠올리거나 적용하게 한다. 확인 결과에 따라 다시 볼 화면 또는 다음 과제를 안내하고, 완료 조건과 성취 판단 기준을 명시한다.
+1. Match the interaction to the goal. Comparison may call for a choice with a reason. A procedure may call for ordering steps. Applying a concept may call for classifying an unfamiliar case or writing a short answer. If learners manipulate or rearrange anything, provide a way to make the same choices by touch and keyboard.
+2. Show how someone works through a representative example and why their decisions make sense. Follow with guided practice, then ask learners to apply the same skill to a new case without cues. A short lesson can combine stages on one screen.
+3. For each screen, specify what learners see and do, how they submit or navigate, and what happens after each relevant response. Supply the actual prompts, correct answers, and likely mistakes for the main tasks. For open responses, define the required evidence, acceptable variants, and cases that need review.
+4. Describe feedback for correct, partially correct, common incorrect, and missing responses where relevant. Point to a next action, decide when hints and answers appear, and specify what to keep or reset on retries and navigation.
+5. End with recall or application. Use the result to suggest which screen to revisit or what to try next. State what counts as finishing the lesson and what counts as meeting each goal.
 
-## 기본 화면 스타일
+## Default visual style
 
-별도 스타일 요구가 없으면 **무채색 학습 노트**를 적용한다. 흰색과 회색 바탕에 명도 차이로 영역을 구분한다. 버튼은 테두리 없이 명확한 텍스트와 채움으로 구별하고 왼쪽 세로 강조 띠는 사용하지 않는다. 빨강은 오류, 초록은 성공, 노랑은 주의에 제한적으로 사용하며 “다시 확인”, “정답”, “확인 필요”처럼 상태를 텍스트로 함께 표시한다.
+Use a grayscale study notebook (무채색 학습 노트) unless the user requests another style. Separate white and gray surfaces by tone. Give buttons distinct fills and clear text, with borderless styling. Leave out left-edge accent stripes. Use red, green, and yellow sparingly for errors, success, and cautions, and pair each status with text such as "Try again", "Correct", or "Check your answer". Use labels in the learner's language.
 
-키보드 포커스는 배경과 구분되는 외곽선으로 보여 주고 읽기 순서에 맞춰 이동하게 한다. 넓은 화면에는 단계 목록을 표시할 수 있다. 좁은 화면에서는 현재 단계와 이전·다음 버튼을 본문 가까이에 배치하고 가로 스크롤 없이 전환할 수 있게 한다. 화면 전환과 제출 피드백을 보조 기술로 확인할 방법도 명시한다.
+Provide a visible focus outline and a tab order that follows reading order. On wide screens, a step list can help with navigation. On narrow screens, keep the current step and Previous and Next controls near the lesson content and avoid horizontal scrolling. Specify how assistive technology will announce screen changes and feedback.
 
-## 설계서와 검수
+## Review the blueprint
 
-설계서에 조건과 시간 계획, 목표와 성취 증거, 화면별 콘텐츠와 상호작용, 피드백과 복습, 화면 스타일, 검수 기준을 담는다. 검수 기준은 준비 상태, 행동, 기대 결과를 짝지어 실제로 확인할 수 있게 쓴다. 대표 오답에서의 재시도, 독립 적용 전 답 공개 여부, 화면 이동 시 입력 보존, 키보드 조작과 좁은 화면 탐색을 활동에 맞게 확인한다.
+Include time and learner constraints, goals and evidence, screen content and interactions, feedback and review, visual defaults, and acceptance criteria. For each check, give the starting state, an action, and the expected result. Check a representative retry, when answers appear during independent practice, which responses survive navigation, and how the lesson works at narrow widths and with a keyboard. When the default style is in use, carry its rules into the handoff, including the treatment of buttons and left edges.
 
-비코딩 과목의 요청이 화면별 설계와 검수 기준으로 이어지는 형태가 필요하면 [막대그래프 설계 예시](references/bar-chart-blueprint.md)를 참고한다.
+See the worked bar chart blueprint in [English](references/bar-chart-blueprint.en.md) or [Korean](references/bar-chart-blueprint.md) for a non-coding example.
