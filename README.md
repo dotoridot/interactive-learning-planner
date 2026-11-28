@@ -2,11 +2,15 @@
 
 [한국어](README.ko.md)
 
+**[Try the lesson](https://dotoridot.github.io/interactive-learning-planner/)** Try reading a bar chart in your browser. No account or install needed.
+
 Give Codex a lesson topic, who will learn it, and how much time they have. Interactive Learning Planner drafts an interactive HTML lesson one screen at a time, with the questions students will answer and the feedback they'll see when they get stuck.
 
 Teachers can use the plan to review the work students will do. Learning designers can hand it to a developer with the scoring rules and screen behaviour already spelled out. The plan is written in the language you request. If you give the learner's language, the learner-facing copy follows that choice.
 
 ## What a plan looks like
+
+[Try the lesson](https://dotoridot.github.io/interactive-learning-planner/)
 
 "Make an interactive lesson about bar charts" gives Codex a topic. Add the mistake you've seen in class and what you want students to be able to do by the end.
 
