@@ -2,7 +2,7 @@
 
 [English](README.md)
 
-**[수업 체험하기](https://dotoridot.github.io/interactive-learning-planner/ko.html)** 설치나 로그인 없이 브라우저에서 막대그래프를 읽고 답을 확인해 보세요.
+**[수업 체험하기](https://dotoridot.github.io/interactive-learning-planner/ko.html)** 설치나 로그인 없이 움직이는 자전거를 어떻게 찍을지 골라 보세요.
 
 무엇을 가르칠지, 누가 배우는지, 수업 시간이 얼마나 되는지 알려주세요. Codex가 학습자가 화면마다 할 일을 정리합니다. 교사는 학생이 무엇을 연습하는지 살펴볼 수 있고, 제작자는 문항과 정답, 자주 나오는 오답에 어떤 안내를 띄울지 확인할 수 있습니다.
 
@@ -12,21 +12,15 @@
 
 [수업 체험하기](https://dotoridot.github.io/interactive-learning-planner/ko.html)
 
-“막대그래프를 읽는 수업을 만들어 줘”라고 시작할 수 있습니다. 학생이 실제로 어디서 틀리는지 덧붙여 보세요.
-
-> 초등학교 5학년이 막대그래프를 읽는 20분짜리 HTML 수업을 기획해 줘. 눈금이 1씩 늘어나는 그래프는 읽을 수 있지만 2씩 늘어나면 자주 틀려. 스마트폰과 키보드로 실습할 수 있어야 해. 수업이 끝나면 처음 보는 그래프에서 두 항목의 값을 읽고 차이를 구했으면 해.
-
-아래 표에서 학습자가 할 일과 제출 뒤 화면 동작을 함께 볼 수 있습니다.
+> 카메라에서 셔터 시간을 처음 조절해 보는 사람을 위한 12분짜리 HTML 수업을 기획해 줘. 주말 모임에서는 자전거를 또렷하게 찍고, 새 장면에서는 움직임 자국을 남기고 싶어. 같은 배경의 모의 노출 두 장을 예측하고 비교한 뒤, 스마트폰이나 키보드로 선택한 이유까지 답할 수 있게 해 줘.
 
 | 화면 | 학습자가 할 일 | 응답 뒤 화면 동작 |
 | --- | --- | --- |
-| 안내 연습 · 5분 | 8권과 4권을 나타낸 막대를 보고 차이를 입력합니다. | 2권을 입력하면 “두 막대 사이에는 두 칸이 있어요. 한 칸은 몇 권인가요?”라고 묻습니다. 답을 남겨 둬서 바로 고칠 수 있게 합니다. |
-| 독립 적용 · 6분 | 새 그래프에서 두 항목의 값과 차이를 입력하고 계산 방법을 고릅니다. | 첫 유효 제출을 기록합니다. 10권, 4권, 차이 6권을 입력하고 ‘큰 값에서 작은 값을 뺐어요’를 고르면 정답입니다. 해설은 제출 뒤에 보여 줍니다. |
-| 복습 · 3분 | 눈금 한 칸의 값을 어떻게 확인하는지 떠올린 뒤 규칙을 펼쳐 봅니다. | 수 대신 칸을 센 학생에게 안내 연습으로 돌아가는 버튼을 보여 줍니다. |
+| 예측하고 비교하기 · 5분 | 선명한 자전거를 찍으려고 1/1000초와 1/30초 중 고릅니다. | 같은 벤치가 있는 모의 노출 두 장을 보여 줍니다. 긴 노출을 골랐다면 헬멧과 바퀴 가장자리를 비교하도록 안내합니다. |
+| 새 장면에서 선택하기 · 5분 | 움직임 자국이 남는 셔터 시간과 이유를 고릅니다. | 1/15초와 셔터가 열린 동안 더 멀리 움직인다는 이유가 정답입니다. 필요하면 분수 비교 방법을 안내합니다. |
+| 마무리 · 2분 | 두 선택을 돌아보고 실제 촬영에서 시험할 한 장을 생각합니다. | 거리, 방향, 속도, 화면 속 크기에 따라 결과가 달라진다고 안내합니다. |
 
-제작자는 독립 적용 화면에서 입력란 하나를 비운 채 제출해 봅니다. 비어 있는 첫 입력란으로 포커스가 옮겨지고, 정답은 가려져 있어야 합니다. 빈칸을 채워 낸 답을 첫 제출로 기록합니다.
-
-[막대그래프 설계 전문](interactive-learning-planner/references/bar-chart-blueprint.md)에는 도입부터 복습까지 20분을 어떻게 나누는지, 그래프를 글로 읽으려면 어떤 설명이 필요한지 적어 두었습니다. [영문 예시](interactive-learning-planner/references/bar-chart-blueprint.en.md)도 볼 수 있습니다.
+[한국어 설계서 전문](interactive-learning-planner/references/cyclist-shutter.md)과 [영문 설계서](interactive-learning-planner/references/cyclist-shutter.en.md)를 볼 수 있습니다.
 
 ## 설치하고 써 보기
 
@@ -64,5 +58,5 @@ npx skills list
 ## 저장소 구성
 
 - [스킬 지침](interactive-learning-planner/SKILL.md)
-- [막대그래프 설계 예시 · 한국어](interactive-learning-planner/references/bar-chart-blueprint.md)
-- [막대그래프 설계 예시 · 영어](interactive-learning-planner/references/bar-chart-blueprint.en.md)
+- [자전거 촬영 설계 예시 · 한국어](interactive-learning-planner/references/cyclist-shutter.md)
+- [자전거 촬영 설계 예시 · 영어](interactive-learning-planner/references/cyclist-shutter.en.md)

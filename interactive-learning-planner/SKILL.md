@@ -31,4 +31,4 @@ Provide a visible focus outline and a tab order that follows reading order. On w
 
 Include time and learner constraints, goals and evidence, screen content and interactions, feedback and review, visual defaults, and acceptance criteria. For each check, give the starting state, an action, and the expected result. Check a representative retry, when answers appear during independent practice, which responses survive navigation, and how the lesson works at narrow widths and with a keyboard. When the default style is in use, carry its rules into the handoff, including the treatment of buttons and left edges.
 
-See the worked bar chart blueprint in [English](references/bar-chart-blueprint.en.md) or [Korean](references/bar-chart-blueprint.md) for a non-coding example.
+See the cyclist photography blueprint in [English](references/cyclist-shutter.en.md) or [Korean](references/cyclist-shutter.md) for a worked non-coding example.

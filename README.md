@@ -2,7 +2,7 @@
 
 [한국어](README.ko.md)
 
-**[Try the lesson](https://dotoridot.github.io/interactive-learning-planner/)** Try reading a bar chart in your browser. No account or install needed.
+**[Try the lesson](https://dotoridot.github.io/interactive-learning-planner/)** Decide how to photograph a moving cyclist. No account or install needed.
 
 Give Codex a lesson topic, who will learn it, and how much time they have. Interactive Learning Planner drafts an interactive HTML lesson one screen at a time, with the questions students will answer and the feedback they'll see when they get stuck.
 
@@ -12,21 +12,15 @@ Teachers can use the plan to review the work students will do. Learning designer
 
 [Try the lesson](https://dotoridot.github.io/interactive-learning-planner/)
 
-"Make an interactive lesson about bar charts" gives Codex a topic. Add the mistake you've seen in class and what you want students to be able to do by the end.
-
-> Plan a 20-minute lesson for fifth graders who can read a bar on an axis marked in ones but misread axes marked in twos. It needs to work on phones and with a keyboard. By the end, students should read two values from a new chart and use them to find the difference.
-
-Here is an excerpt of a blueprint you can hand to a builder.
+> Plan a 12-minute HTML lesson for someone learning the shutter control on their camera. At a weekend ride they want a sharp picture of a cyclist. In a new scene they want a motion streak. Let them predict, compare two simulated exposures with the same fixed background, and explain their choice on a phone or with a keyboard.
 
 | Screen | What the learner does | What the screen does next |
 | --- | --- | --- |
-| Guided practice · 5 min | Read bars at 8 and 4 and enter the difference. | If the learner enters 2, say "There are two tick intervals between the bars. How many books does each interval represent?" Keep the answer in the field for a retry. |
-| Independent practice · 6 min | Read bars at 10 and 4, enter both counts and the difference, then choose the calculation method. | Score the first complete attempt. Accept 10, 4, 6, and "Subtract the smaller count from the larger count." Show explanations after submission. |
-| Review · 3 min | Recall what one tick interval means before revealing the rule. | Offer the guided question again if the learner counted intervals instead of reading the scale. |
+| Predict and compare · 5 min | Choose 1/1000 s or 1/30 s for a clear rider. | Show both simulated results against the same bench. If the learner chose the longer exposure, point to the edges of the helmet and wheels. |
+| Try a new scene · 5 min | Choose a shutter time and a reason to show a passing rider’s streak. | Accept 1/15 s and the reason that the rider travels farther while the shutter is open. Explain how to compare the fractions if needed. |
+| Finish · 2 min | Review the two choices and plan a test frame in a real scene. | Remind the learner that speed, direction, distance and framing change the result. |
 
-An acceptance check gives the builder something to test. Submit the independent question with an empty field. Focus should move to that field, the answer should stay hidden, and the next complete submission should still count as the first attempt.
-
-The [full English example](interactive-learning-planner/references/bar-chart-blueprint.en.md) shows how the opening screens fit into the 20 minutes and how a learner can read the chart with assistive technology. You can also read the [Korean example](interactive-learning-planner/references/bar-chart-blueprint.md).
+[Read the full English blueprint](interactive-learning-planner/references/cyclist-shutter.en.md) or [the Korean blueprint](interactive-learning-planner/references/cyclist-shutter.md).
 
 ## Quick start
 
@@ -41,7 +35,7 @@ npx skills list
 
 The first skills command lists what the public repository provides. The second installs this skill for Codex in the current project. The last confirms it is installed locally.
 
-Open Codex in the same project. Type `$interactive-learning-planner` to select the skill, then paste the bar chart prompt above or describe your own lesson. For a first run, include the time available, what learners already know, any device or accessibility needs, and one thing learners should be able to do on their own. Attach any required teaching material or tell Codex where to find it.
+Open Codex in the same project. Type `$interactive-learning-planner` to select the skill, then paste the cyclist photography prompt above or describe your own lesson. For a first run, include the time available, what learners already know, any device or accessibility needs, and one thing learners should be able to do on their own. Attach any required teaching material or tell Codex where to find it.
 
 ## What to expect
 
@@ -64,5 +58,5 @@ See the [skills CLI troubleshooting guide](https://github.com/vercel-labs/skills
 ## Repository guide
 
 - [Skill instructions](interactive-learning-planner/SKILL.md)
-- [Worked example in English](interactive-learning-planner/references/bar-chart-blueprint.en.md)
-- [Worked example in Korean](interactive-learning-planner/references/bar-chart-blueprint.md)
+- [Cyclist photography blueprint in English](interactive-learning-planner/references/cyclist-shutter.en.md)
+- [Cyclist photography blueprint in Korean](interactive-learning-planner/references/cyclist-shutter.md)

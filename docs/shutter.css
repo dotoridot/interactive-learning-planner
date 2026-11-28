@@ -1,0 +1,27 @@
+
+.photo-lesson { max-width: 61rem; overflow-wrap: anywhere; }
+:lang(ko) .photo-lesson { word-break: keep-all; }
+.photo-lesson h1 { margin-bottom: .85rem; }
+.shutter-steps { display:flex; flex-wrap:wrap; gap:.35rem 1.3rem; padding:0 0 .7rem; margin:0 0 1rem; color:var(--muted); list-style-position:inside; border-bottom:1px solid var(--line); font-size:.88rem; }
+.shutter-steps [aria-current] { color:#171717; font-weight:760; text-decoration:underline; text-underline-offset:.28em; }
+.shutter-task { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:1.3rem 2.2rem; }
+.shutter-task p { max-width:46ch; }
+.question { font-weight:720; }
+.shutter-task fieldset { min-width:0; }
+.shutter-task .option { align-items:flex-start; padding-block:.5rem; }
+.shutter-task .option input { margin-top:.14rem; }
+.photo-lesson .feedback { margin-top:.85rem; }
+.photo-lesson .screen-nav { justify-content:space-between; }
+.comparison { margin-top:1.2rem; }
+.comparison .simulation-note { margin:.35rem 0 .85rem; font-size:.88rem; color:var(--muted); max-width:71ch; }
+.captures { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.7rem; }
+.captures figure { padding:0; overflow:hidden; }
+.captures canvas { display:block; width:100%; height:auto; }
+.captures figcaption { display:grid; gap:.2rem; padding:.6rem .7rem; }
+.captures figcaption span { font-size:.83rem; font-weight:480; color:var(--muted); }
+@media(max-width:620px) {
+  .photo-lesson { padding-inline:.75rem; }
+  .shutter-task { grid-template-columns:1fr; gap:.75rem; }
+  .shutter-steps { gap:.35rem .85rem; }
+}
+@media(max-width:380px) { .captures { grid-template-columns:1fr; } }
