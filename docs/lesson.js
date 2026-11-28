@@ -9,6 +9,27 @@
   let firstAttempt = null;
   let guidedNeedsScale = false;
   let current = 0;
+  const storageKey = "ilp.bar-chart.v1";
+  const languageLink = document.querySelector(".language-link");
+  const otherLanguage = languageLink.getAttribute("href");
+  const checked = {};
+  let saveAvailable = true;
+  let recorded;
+  try {
+    recorded = JSON.parse(localStorage.getItem(storageKey));
+  } catch {
+    saveAvailable = false;
+  }
+  const storageNotice = document.createElement("p");
+  storageNotice.className = "font-notice";
+  storageNotice.setAttribute("role", "status");
+  lesson.after(storageNotice);
+  function warnStorage() {
+    storageNotice.textContent = document.documentElement.lang === "ko"
+      ? "이 브라우저에 진도를 저장할 수 없습니다. 계속하려면 이 탭을 열어 두세요."
+      : "This browser could not save progress. Keep this tab open to continue.";
+  }
+  if (!saveAvailable) warnStorage();
 
   function insert(message, values) {
     return message.replace(/\{(\w+)\}/g, (_, key) => values[key]);
@@ -146,6 +167,7 @@
     sections[current].hidden = true;
     stepButtons[Math.min(current, stepCount - 1)].removeAttribute('aria-current');
     current = step;
+    languageLink.href = otherLanguage + "#step-" + current;
     sections[current].hidden = false;
     stepButtons[Math.min(current, stepCount - 1)].setAttribute('aria-current', 'step');
     if (moveFocus) {
@@ -255,39 +277,115 @@
   }
 
   const scorers = { scale: scoreScale, guided: scoreGuided, independent: scoreIndependent };
-  for (const form of lesson.querySelectorAll('form')) {
+  const forms = [...lesson.querySelectorAll('form')];
+
+  function readFields(form) {
+    return [...form.querySelectorAll('input')].map(input=>input.type === 'radio' ? input.checked : input.value);
+  }
+
+  function writeFields(form, values) {
+    if (!Array.isArray(values)) return;
+    form.querySelectorAll('input').forEach((input,i) => {
+      if (input.type === 'radio') input.checked = values[i] === true;
+      else if (typeof values[i] === 'string') input.value = values[i];
+    });
+  }
+
+  function save() {
+    try {
+      localStorage.setItem(storageKey, JSON.stringify({
+        current, firstAttempt, guidedNeedsScale, checked,
+        drafts: Object.fromEntries(forms.map(form=>[form.id, readFields(form)]))
+      }));
+      if (!saveAvailable) { saveAvailable = true; storageNotice.textContent = ""; }
+    } catch {
+      if (saveAvailable) { saveAvailable = false; warnStorage(); }
+    }
+  }
+
+  function openStep(step) {
+    const hash = "#step-" + step;
+    if (location.hash !== hash) history.pushState(null, "", hash);
+    show(step);
+    save();
+  }
+
+  function stepFromUrl() {
+    const match = location.hash.match(/^#step-(\d+)$/);
+    const step = Number(match?.[1]);
+    return step <= stepCount ? step : undefined;
+  }
+
+  function clearFeedback(form) {
+    for (const input of form.querySelectorAll('input')) {
+      input.removeAttribute('aria-invalid');
+      input.removeAttribute('aria-describedby');
+    }
+    const status = form.querySelector('[role="status"]');
+    delete status.dataset.state;
+    status.replaceChildren();
+    form.querySelector('.retry').hidden = true;
+  }
+
+  function clearIfEdited(form) {
+    const last = checked[form.id];
+    if (last && readFields(form).some((value,i)=>value !== last[i])) clearFeedback(form);
+  }
+
+  for (const form of forms) {
+    const last = recorded?.checked?.[form.id];
+    if (Array.isArray(last)) {
+      writeFields(form, last);
+      if (validate(form)) {
+        checked[form.id] = last;
+        scorers[form.id](form);
+      }
+    }
+    writeFields(form, recorded?.drafts?.[form.id]);
+    clearIfEdited(form);
+    form.addEventListener('input', () => {
+      clearIfEdited(form);
+      save();
+    });
     form.addEventListener('submit', event => {
       event.preventDefault();
       if (!validate(form)) return;
       form.querySelector('button[type="submit"]').focus({ preventScroll: true });
       scorers[form.id](form);
+      checked[form.id] = readFields(form);
+      save();
     });
     form.querySelector('.retry').addEventListener('click', () => {
       const control = form.querySelector('[aria-invalid="true"]') || form.querySelector('input:checked');
       control.focus();
     });
   }
+  firstAttempt = typeof recorded?.firstAttempt?.reading === 'boolean' && typeof recorded.firstAttempt.difference === 'boolean'
+    ? recorded.firstAttempt : null;
+  guidedNeedsScale = recorded?.guidedNeedsScale === true;
+  window.addEventListener("hashchange", () => {
+    show(stepFromUrl() ?? 0);
+    save();
+  });
 
   lesson.addEventListener('click', event => {
     const button = event.target.closest('button');
-    if (button?.dataset.step !== undefined) show(Number(button.dataset.step));
+    if (button?.dataset.step !== undefined) openStep(Number(button.dataset.step));
     if (button?.id === 'restart') {
       for (const form of lesson.querySelectorAll('form')) {
         form.reset();
-        for (const input of form.querySelectorAll('input')) {
-          input.removeAttribute('aria-invalid');
-          input.removeAttribute('aria-describedby');
-        }
-        form.querySelector('[role="status"]').replaceChildren();
-        form.querySelector('.retry').hidden = true;
+        clearFeedback(form);
       }
       for (const disclosure of lesson.querySelectorAll('details')) disclosure.open = false;
       firstAttempt = null;
       guidedNeedsScale = false;
-      show(0);
+      for (const name of Object.keys(checked)) delete checked[name];
+      openStep(0);
     }
   });
 
-  show(0, false);
+  const savedStep = Number.isInteger(recorded?.current) && recorded.current >= 0 && recorded.current <= stepCount
+    ? recorded.current : 0;
+  show(stepFromUrl() ?? savedStep, false);
   lesson.hidden = false;
 })();

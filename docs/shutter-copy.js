@@ -1,5 +1,15 @@
 const shutterCopy = {
   en: {
+    dashboard: {
+      title: "Learning dashboard", progress: "Lesson progress", assessment: "Your answers", summary: (count,total) => `${count} of ${total} activities passed`,
+      evidence: ["Choose an exposure for a sharp outline.", "Choose an exposure for a streak and explain your reasoning."],
+      empty: "No answer checked yet", draft: "Draft saved · no answer checked yet", tryAgain: "Needs another try",
+      passed: "Passed", first: "Passed on the first check", retried: "Passed after a retry",
+      checks: (count) => `${count} ${count === 1 ? "check" : "checks"}`,
+      start: "Start the lesson", next: "Try the new scene", locked: ["Pass the prediction to open the new scene.", "Pass both activities to open the review."], resume: ["Resume prediction", "Resume the new scene", "Review both choices"],
+      storage: "Progress and draft choices are saved in this browser.", unavailable: "This browser could not save progress. Keep this tab open to continue.",
+      archive: "Try another lesson · Read a bar chart", nav: "Lesson navigation"
+    },
     steps: ["Predict and compare", "Try a new scene", "Finish"],
     step: ["Step 1 of 2", "Step 2 of 2", "Review"],
     scenario: [
@@ -9,7 +19,7 @@ const shutterCopy = {
     question: ["Which exposure would you try to keep the rider sharp?", "Which exposure would you try to show the rider’s motion?"],
     seconds: "s", speed: "Exposure time", reason: "Why would this exposure work?",
     reasons: ["The moving rider travels farther while the shutter is open.", "A larger denominator means the shutter is open longer.", "The stationary background moves with the rider."],
-    check: "Check prediction", checkIndependent: "Check my choice", next: "Try the new scene", previous: "Back to comparison", restart: "Start over",
+    check: "Check prediction", checkIndependent: "Check my choice", next: "Try the new scene", previous: "Back to comparison", restart: "Review from the beginning",
     fill: "Choose an exposure before checking.", fillReason: "Choose a reason before checking.",
     right: ["Correct. A shorter exposure captures less travel and keeps the rider’s edge clearer here.", "Correct. The longer exposure lets the cyclist move farther while the shutter is open. The bench stays sharp."],
     wrong: ["Try again. Compare the edges of the helmet and wheels. The rider travels farther during the longer exposure.", "Try again. A shorter exposure records less travel. Look for the wider streak while the bench stays sharp."],
@@ -21,6 +31,16 @@ const shutterCopy = {
     nikon: "Nikon · Understanding shutter speed", fuji: "FUJIFILM · Blurring motion with long shutter speeds"
   },
   ko: {
+    dashboard: {
+      title: "학습 대시보드", progress: "수업 진도", assessment: "문제별 풀이 결과", summary: (count,total) => `활동 ${total}개 중 ${count}개 통과`,
+      evidence: ["윤곽을 선명하게 찍을 노출 시간을 고릅니다.", "움직임 자국을 남길 노출 시간과 그 이유를 고릅니다."],
+      empty: "아직 확인한 답 없음", draft: "선택 저장됨 · 아직 확인한 답 없음", tryAgain: "다시 풀기 필요",
+      passed: "통과", first: "첫 확인에서 통과", retried: "다시 풀어 통과",
+      checks: (count) => `답 확인 ${count}회`,
+      start: "수업 시작", next: "새 장면 풀기", locked: ["예측 문제를 통과하면 새 장면을 열 수 있습니다.", "두 활동을 통과하면 복습을 열 수 있습니다."], resume: ["예측 이어서 풀기", "새 장면 이어서 풀기", "두 문제 복습하기"],
+      storage: "이 브라우저에 진도와 선택한 답을 저장합니다.", unavailable: "이 브라우저에 진도를 저장할 수 없습니다. 계속하려면 이 탭을 열어 두세요.",
+      archive: "다른 수업 · 막대그래프 읽기", nav: "수업 탐색"
+    },
     steps: ["예측하고 비교하기", "새 장면에서 선택하기", "마무리"],
     step: ["1 / 2단계", "2 / 2단계", "복습"],
     scenario: [
@@ -30,7 +50,7 @@ const shutterCopy = {
     question: ["사람의 윤곽을 또렷하게 찍으려면 어느 노출 시간부터 써 보겠어요?", "자전거의 움직임을 흐릿한 자국으로 남기려면 어느 노출 시간부터 써 보겠어요?"],
     seconds: "초", speed: "노출 시간", reason: "이 노출 시간이 목표에 맞는 이유는 무엇인가요?",
     reasons: ["셔터가 열린 동안 자전거가 더 멀리 움직이기 때문입니다.", "분모가 클수록 셔터가 더 오래 열리기 때문입니다.", "고정된 배경이 자전거와 함께 움직이기 때문입니다."],
-    check: "예측 확인", checkIndependent: "선택 확인", next: "새 장면 풀기", previous: "비교로 돌아가기", restart: "처음부터",
+    check: "예측 확인", checkIndependent: "선택 확인", next: "새 장면 풀기", previous: "비교로 돌아가기", restart: "첫 문제 다시 보기",
     fill: "노출 시간을 고른 뒤 확인하세요.", fillReason: "이유를 고른 뒤 확인하세요.",
     right: ["정답입니다. 노출 시간이 짧으면 그 사이에 움직인 거리가 줄어들어 이 장면에서 자전거 윤곽이 더 또렷합니다.", "정답입니다. 셔터가 열린 시간이 길수록 그 사이에 자전거가 더 멀리 움직입니다. 벤치는 그대로 또렷합니다."],
     wrong: ["다시 확인해 보세요. 헬멧과 바퀴 가장자리를 비교하세요. 노출 시간이 길면 그 사이에 자전거가 더 멀리 갑니다.", "다시 확인해 보세요. 짧은 노출은 움직인 구간이 작습니다. 벤치가 또렷한 채 자전거가 더 길게 흐려진 쪽을 찾으세요."],

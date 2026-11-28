@@ -2,7 +2,7 @@
 
 [English](README.md)
 
-**[수업 체험하기](https://dotoridot.github.io/interactive-learning-planner/ko.html)** 설치나 로그인 없이 움직이는 자전거를 어떻게 찍을지 골라 보세요.
+**[수업 체험하기](https://dotoridot.github.io/interactive-learning-planner/ko.html#dashboard)** 설치나 로그인 없이 움직이는 자전거를 어떻게 찍을지 골라 보세요.
 
 무엇을 가르칠지, 누가 배우는지, 수업 시간이 얼마나 되는지 알려주세요. Codex가 학습자가 화면마다 할 일을 정리합니다. 교사는 학생이 무엇을 연습하는지 살펴볼 수 있고, 제작자는 문항과 정답, 자주 나오는 오답에 어떤 안내를 띄울지 확인할 수 있습니다.
 
@@ -10,17 +10,20 @@
 
 ## 수업을 어떻게 설계하나요?
 
-[수업 체험하기](https://dotoridot.github.io/interactive-learning-planner/ko.html)
+[수업 체험하기](https://dotoridot.github.io/interactive-learning-planner/ko.html#dashboard)
 
 > 카메라에서 셔터 시간을 처음 조절해 보는 사람을 위한 12분짜리 HTML 수업을 기획해 줘. 주말 모임에서는 자전거를 또렷하게 찍고, 새 장면에서는 움직임 자국을 남기고 싶어. 같은 배경의 모의 노출 두 장을 예측하고 비교한 뒤, 스마트폰이나 키보드로 선택한 이유까지 답할 수 있게 해 줘.
 
 | 화면 | 학습자가 할 일 | 응답 뒤 화면 동작 |
 | --- | --- | --- |
+| 대시보드 | 두 활동 중 통과한 활동을 확인하고 수업을 이어갑니다. | 이 브라우저에 기록된 문항별 풀이 결과와 답 확인 횟수를 보여 줍니다. 아직 확인하지 않은 선택도 다시 열 수 있습니다. |
 | 예측하고 비교하기 · 5분 | 선명한 자전거를 찍으려고 1/1000초와 1/30초 중 고릅니다. | 같은 벤치가 있는 모의 노출 두 장을 보여 줍니다. 긴 노출을 골랐다면 헬멧과 바퀴 가장자리를 비교하도록 안내합니다. |
 | 새 장면에서 선택하기 · 5분 | 움직임 자국이 남는 셔터 시간과 이유를 고릅니다. | 1/15초와 셔터가 열린 동안 더 멀리 움직인다는 이유가 정답입니다. 필요하면 분수 비교 방법을 안내합니다. |
 | 마무리 · 2분 | 두 선택을 돌아보고 실제 촬영에서 시험할 한 장을 생각합니다. | 거리, 방향, 속도, 화면 속 크기에 따라 결과가 달라진다고 안내합니다. |
 
 [한국어 설계서 전문](interactive-learning-planner/references/cyclist-shutter.md)과 [영문 설계서](interactive-learning-planner/references/cyclist-shutter.en.md)를 볼 수 있습니다.
+
+화면 상단의 **대시보드** 버튼이나 왼쪽의 **Interactive Learning Planner**를 누르면 같은 학습 대시보드로 돌아갑니다. 수업을 이어 열면 이 브라우저에 저장된 선택을 확인할 수 있습니다.
 
 ## 설치하고 써 보기
 

@@ -1,6 +1,6 @@
 # Worked example: Photographing a moving cyclist
 
-[한국어 설계서](cyclist-shutter.md) · [Try the live lesson](https://dotoridot.github.io/interactive-learning-planner/)
+[한국어 설계서](cyclist-shutter.md) · [Try the live lesson](https://dotoridot.github.io/interactive-learning-planner/#dashboard)
 
 ## Learners and evidence
 
@@ -10,9 +10,16 @@ A 12-minute exercise for someone who can take a photo but is new to the shutter 
 
 | Screen | Prompt and materials | Feedback and next action |
 | --- | --- | --- |
+| Dashboard | Review progress and the evidence for each activity. | Open the first activity, the next unfinished activity, or review both choices when both activities pass. |
 | Predict and compare · 5 min | A cyclist passes a bench at a park. The tripod is fixed. Ask which of 1/1000 s and 1/30 s the learner would try for a clear outline. Show a comparison of the same scene after a choice is submitted. | If they choose 1/30 s, direct them to the helmet and wheel edges. If they choose 1/1000 s, connect the clearer outline to the shorter distance recorded. Offer the second scene after the correct choice. |
 | Try a new scene · 5 min | A slower cyclist passes the bench. This time the assignment calls for a streak. Offer 1/250 s and 1/15 s. Ask the learner to explain the effect. | Accept 1/15 s plus “The moving rider travels farther while the shutter is open.” For a shorter exposure, direct attention to the length of the streak. For the denominator misconception, explain that 1/15 splits a second into fewer pieces. For the moving-background misconception, point to the fixed bench. |
-| Finish · 2 min | State which exposure helped with each goal. Have the learner think of a first test frame for a real scene. | Explain that the rider’s speed, direction, distance and framing affect visible blur. Offer a return to the second choice or a fresh start. |
+| Finish · 2 min | State which exposure helped with each goal. Have the learner think of a first test frame for a real scene. | Explain that the rider’s speed, direction, distance and framing affect visible blur. Offer a return to the second choice or a review from the beginning with the recorded evidence retained. |
+
+## Dashboard, evidence, and resume
+
+Both the **Dashboard** action and the upper-left brand link open the same dashboard. Each row names the activity and its checkable criterion. Progress counts activities with a successful check out of the two required activities. Show a separate result per activity with the number of complete submissions and whether the first one passed. After a failed complete submission, give feedback and show that another try is needed. A draft or an incomplete submission leaves the result unchecked. The independent case requires both exposure time and reason before it counts. Feedback reveals the comparison after the first complete submission. Its use as a hint is unmeasured.
+
+Save selected answers, checked answers, first-check results, counts, and the last lesson step in this browser. English and Korean use the same records. Resume at the next unfinished activity or review after both are passed. Deep links open their requested step when its prerequisite is met. Back, reload, and returning to the dashboard preserve the evidence. Show a status message when browser storage fails.
 
 ## Simulation and accessibility
 
@@ -25,5 +32,5 @@ Use White Worksheet by default, with the learner’s preferences and accessibili
 - Submit without a selection, then choose 1/30 s. Focus goes to the exposure group on the incomplete submission. The next submission reveals both simulated stills and feedback about rider edges.
 - Choose 1/1000 s and go to the new scene. The new heading receives focus and the new comparison is still hidden until a complete response.
 - In the new scene choose 1/15 s with the denominator explanation, then retry with the motion explanation. The first response gives the fraction clue. The retry enables Finish.
-- Navigate back and return to the new scene. The choice and feedback survive. Start over from Finish and check that all answers are clear.
+- Open the dashboard with each header entry point, then resume. At 0/2, show no checked answer. After one pass, show 1/2 and the actual check count. After both pass, show 2/2 and offer review. Reload between draft and submission and switch language from the new scene. Both preserve the draft and checked results. From Finish, review from the beginning and confirm the evidence remains.
 - Repeat at 360 CSS pixels and with reduced motion. The comparison, text equivalents, keyboard controls, and progress remain available without horizontal scrolling.

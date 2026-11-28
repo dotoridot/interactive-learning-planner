@@ -30,6 +30,10 @@ Assume students work on their own and can subtract small whole numbers. The time
 - If an answer is missing or a field does not contain a whole number, explain what to enter, move focus to the first affected field, and wait for a valid submission. Record the first complete attempt for the learning goals. Later attempts update feedback and keep that first score.
 - Keep entries, the latest feedback, and the first independent score when learners use Previous and Next during the session. They can finish on the review screen. If they skipped the independent task, show "Unchecked" for the goals and link back to that screen.
 
+## Dashboard evidence for a reusable version
+
+Report the two independent criteria separately. Read both bar values correctly and compute the difference with the subtraction method. Record the first valid independent submission and keep drafts and the last open step in this browser. If a version shows overall completion, define its required activities and denominator explicitly. Before the independent submission, show both criteria as unchecked. Current archived demos show first-attempt evidence in their own review and link to the shared dashboard through both header controls. The shared dashboard reports the photography lesson and links back to this worksheet.
+
 ## Accessible chart and navigation
 
 Start each axis at zero and mark it in twos. Keep category labels next to the bars. Give each chart a **Read chart as text** control. The equivalent description identifies the axis unit and tick labels and says where each bar ends in terms of tick position, so students still interpret the scale. For the independent chart, for example, list the ticks at 0, 2, 4, 6, 8, and 10. Say "The picture books bar ends at the fifth tick above zero. The history books bar ends at the second tick above zero." Use the same description for sighted learners and screen reader users who open it.

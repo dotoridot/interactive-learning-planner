@@ -25,3 +25,25 @@
   .shutter-steps { gap:.35rem .85rem; }
 }
 @media(max-width:380px) { .captures { grid-template-columns:1fr; } }
+
+.dashboard-progress {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .65rem 1.25rem;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 1rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid var(--line);
+}
+.route-note { margin-bottom: .75rem; color: var(--muted); }
+#dashboard-count { font-variant-numeric: tabular-nums; }
+.dashboard-progress progress { display: block; width: 100%; margin-top: .3rem; accent-color: #272727; }
+.topic-results { list-style: none; margin: .35rem 0 0; padding: 0; }
+.topic-results li { display: grid; grid-template-columns: minmax(0, 3fr) minmax(9rem, 2fr); gap: .6rem 1.5rem; padding: .75rem 0; border-bottom: 1px solid var(--line); }
+.topic-results p, .dashboard-storage { color: var(--muted); font-size: .875rem; }
+.dashboard-next { display: flex; align-items: center; flex-wrap: wrap; gap: .55rem; margin-top: 1rem; }
+.dashboard-storage { margin: .65rem 0 0; }
+@media (max-width: 500px) {
+  .topic-results li { grid-template-columns: minmax(0, 1fr); }
+}
