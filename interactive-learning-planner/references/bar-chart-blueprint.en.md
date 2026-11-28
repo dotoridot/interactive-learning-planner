@@ -34,7 +34,7 @@ Assume students work on their own and can subtract small whole numbers. The time
 
 Start each axis at zero and mark it in twos. Keep category labels next to the bars. Give each chart a **Read chart as text** control. The equivalent description identifies the axis unit and tick labels and says where each bar ends in terms of tick position, so students still interpret the scale. For the independent chart, for example, list the ticks at 0, 2, 4, 6, 8, and 10. Say "The picture books bar ends at the fifth tick above zero. The history books bar ends at the second tick above zero." Use the same description for sighted learners and screen reader users who open it.
 
-Use grayscale surfaces and borderless buttons. Leave out left-edge stripes. Pair status colors with text such as **Correct** and **Check the scale**. Keep keyboard focus visible. Show the current step near the heading on a phone and Previous and Next near the content. On a screen change, focus the new heading. Present scoring feedback through a status region and keep focus on the submit control after a valid response.
+Use **White Worksheet** by default. Use a white page, light gray dividers, a rounded heading face, a legible sans serif body, and borderless buttons. Learner preferences and accessibility needs take precedence. Pair restrained status accents with visible text such as **Correct** and **Check the scale**. Keep keyboard focus visible. Show the current step near the heading on a phone and Previous and Next near the content. On a screen change, focus the new heading. Present scoring feedback through a status region and keep focus on the submit control after a valid response.
 
 ## Acceptance checks
 

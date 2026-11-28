@@ -47,7 +47,7 @@ Open Codex in the same project. Type `$interactive-learning-planner` to select t
 
 The plan connects learning goals to activities and evidence. It gives each screen a time allowance, prompts or materials, and rules for feedback and navigation. It also specifies what learners do after the worked example, how they review the lesson, and which cases to check during implementation.
 
-The default visual style is a grayscale study notebook with borderless buttons and no left-edge accent stripes. It pairs small amounts of red, green, and yellow with text labels for feedback, keeps keyboard focus visible, and puts navigation within reach on small screens. Describe your style if the lesson needs to fit an existing design.
+The default is **White Worksheet**: a white page with light gray dividers, rounded headings, and an easy-to-read sans serif body. Use monospace for code and borderless buttons with visible keyboard focus. Reserve red, green, and yellow for labeled feedback. A single short explanation panel can help with a worked example or a new rule. The learner’s stated preferences and accessibility needs take precedence. The English and Korean examples use [Jua](https://github.com/google/fonts/tree/main/ofl/jua) and [Noto Sans KR](https://github.com/google/fonts/tree/main/ofl/notosanskr), with their SIL OFL 1.1 notices in [the font directory](docs/fonts/).
 
 The default deliverable is a plan. Ask for HTML explicitly if you want Codex to build it as well. Review the lesson content and try the interactions with your learners before relying on it in class.
 

@@ -23,7 +23,7 @@ Write a plan a teacher can review and a builder can implement. Implement the les
 
 ## Default visual style
 
-Use a grayscale study notebook (무채색 학습 노트) unless the user requests another style. Separate white and gray surfaces by tone. Give buttons distinct fills and clear text, with borderless styling. Leave out left-edge accent stripes. Use red, green, and yellow sparingly for errors, success, and cautions, and pair each status with text such as "Try again", "Correct", or "Check your answer". Use labels in the learner's language.
+Use **White Worksheet (흰색 학습지)** when the learner or user has not requested another style. Learner preferences and accessibility needs override these defaults. Use a white canvas, light gray dividers and work surfaces, rounded headings, a legible sans serif body, and monospace code. Choose typefaces that cover the learner’s script and verify actual glyph rendering. Use fill and text to distinguish borderless buttons and omit left-edge stripes. Reserve red, green, and yellow for errors, success, and cautions, with an explicit label in the learner’s language. Add one short explanatory panel when a worked example or new rule benefits from it. When bundling fonts, check redistribution and modification terms and include required notices.
 
 Provide a visible focus outline and a tab order that follows reading order. On wide screens, a step list can help with navigation. On narrow screens, keep the current step and Previous and Next controls near the lesson content and avoid horizontal scrolling. Specify how assistive technology will announce screen changes and feedback.
 
